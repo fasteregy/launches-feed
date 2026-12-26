@@ -1,7 +1,45 @@
 {
- "rev": 1,
- "generated": "2026-12-25T11:11:43Z",
+ "rev": 2,
+ "generated": "2026-12-26T06:04:32Z",
  "items": [
+  {
+   "id": "honor-tablet-x10-note-20261225",
+   "company": "Honor",
+   "company_ar": "هونر",
+   "name": "Honor Tablet X10 Note",
+   "category": "tablet",
+   "announced": "2026-12-25",
+   "market": "الصين",
+   "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/honor-tablet-x10-note-launches-with-9-000mah-battery-7-5-inch-display-and-ip69k.jpg",
+   "source": "https://www.gizmochina.com/2026/12/25/honor-tablet-x10-note-launches-as-a-smartphone-tablet-hybrid-with-9000mah-battery-and-7-5-inch-display/",
+   "note": "إعلان رسمي — السعر لسه مش معلن",
+   "price": "$241"
+  },
+  {
+   "id": "oppo-12-6-inch-tablet-20261225",
+   "company": "Oppo",
+   "company_ar": "أوبو",
+   "name": "Oppo 12.6-inch Tablet",
+   "category": "tablet",
+   "announced": "2026-12-25",
+   "market": "أوروبا",
+   "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/oppo-pad-6-f-tablet.png",
+   "source": "https://www.notebookcheck.net/Oppo-releases-affordable-12-6-inch-Android-tablet-with-11-000-mAh-battery-and-optional-LTE-in-Europe.1488479.0.html",
+   "note": "إعلان رسمي — السعر لسه مش معلن",
+   "price": "€399.99"
+  },
+  {
+   "id": "nubia-10-1-inch-tablet-20261225",
+   "company": "Nubia",
+   "company_ar": "نوبيا",
+   "name": "Nubia 10.1-inch Tablet",
+   "category": "tablet",
+   "announced": "2026-12-25",
+   "market": "عالمي",
+   "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/nubia-pad-se-news-tablet-.png",
+   "source": "https://www.notebookcheck.net/Nubia-launches-affordable-Android-tablet-with-10-1-inch-display-and-4G-LTE.1488270.0.html",
+   "note": "إعلان رسمي — السعر لسه مش معلن"
+  },
   {
    "id": "xiaomi-power-bank-10000-55w-2026-12-23",
    "company": "Xiaomi",
