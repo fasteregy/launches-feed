@@ -1,7 +1,56 @@
 {
- "rev": 1,
- "generated": "2026-12-25T11:11:43Z",
+ "rev": 2,
+ "generated": "2026-12-26T06:04:32Z",
  "items": [
+  {
+   "id": "iqoo-16r-20261226",
+   "company": "iQOO",
+   "company_ar": "آيكو",
+   "name": "iQOO 16R",
+   "category": "phone",
+   "announced": "2026-12-26",
+   "market": "الصين",
+   "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/12087.jpg",
+   "source": "https://www.gizmochina.com/2026/12/26/iqoo-16r-china-telecom-listing-confirms-design-dimensity-9500m-chip-and-9100mah-battery/",
+   "note": "ظهر في قاعدة China Telecom — الإعلان الرسمي لسه ما جاءش",
+   "price": "$168"
+  },
+  {
+   "id": "nothing-phone-4c-20261224",
+   "company": "Nothing",
+   "company_ar": "ناثينج",
+   "name": "Nothing Phone (4c)",
+   "category": "phone",
+   "announced": "2026-12-24",
+   "market": "عالمي",
+   "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/nothing-phone-4c.png",
+   "source": "https://www.gizmochina.com/2026/12/24/nothing-phone-4c-design-and-launch-details-teased/",
+   "note": "الإعلان الرسمي ٢٨ ديسمبر ٢٠٢٦ — التوفر في مصر لسه مش معروف"
+  },
+  {
+   "id": "redmi-note-17-aura-edition-20261224",
+   "company": "Xiaomi",
+   "company_ar": "شاومي",
+   "name": "Redmi Note 17 Aura Edition",
+   "category": "phone",
+   "announced": "2026-12-24",
+   "market": "الصين",
+   "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/redmi-note-17-aura-edition-gets-january-5-launch-date-with-vegan-leather-design.webp",
+   "source": "https://www.gizmochina.com/2026/12/24/redmi-note-17-aura-edition-gets-january-5-launch-date-with-vegan-leather-design-and-108-mp-camera/",
+   "note": "موعد الإطلاق ٥ يناير ٢٠٢٧ — التوفر في مصر لسه مش معروف"
+  },
+  {
+   "id": "huawei-nova-17-view-20261224",
+   "company": "Huawei",
+   "company_ar": "هواوي",
+   "name": "Huawei nova 17 View",
+   "category": "phone",
+   "announced": "2026-12-24",
+   "market": "الصين",
+   "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-view-se-launch-date-design/-952x498w6/gsmarena_00.jpg",
+   "source": "https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php",
+   "note": "الإطلاق ٥ يناير ٢٠٢٧ — التوفر في مصر لسه مش معروف"
+  },
   {
    "id": "xiaomi-store-power-bank-10000-55w-2026-12-23",
    "company": "Xiaomi",
