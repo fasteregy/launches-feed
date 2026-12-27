@@ -1,7 +1,31 @@
 {
- "rev": 2,
- "generated": "2026-12-26T06:04:32Z",
+ "rev": 3,
+ "generated": "2026-12-27T06:22:12Z",
  "items": [
+  {
+   "id": "huawei-nova-17-se-20261227",
+   "company": "Huawei",
+   "company_ar": "هواوي",
+   "name": "Huawei nova 17 SE",
+   "category": "phone",
+   "announced": "2026-12-27",
+   "market": "الصين",
+   "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-nova-17-se-more-details/-952x498w6/gsmarena_000.jpg",
+   "source": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
+   "note": "تسريب سعة البطارية — الإعلان الرسمي لسه ما جاءش"
+  },
+  {
+   "id": "samsung-galaxy-a58-20261226",
+   "company": "Samsung",
+   "company_ar": "سامسونج",
+   "name": "Samsung Galaxy A58",
+   "category": "phone",
+   "announced": "2026-12-26",
+   "market": "عالمي",
+   "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-a58-renders-leak/-952x498w6/gsmarena_000.jpg",
+   "source": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+   "note": "شهادة MIIT — الإعلان الرسمي لسه ما جاءش"
+  },
   {
    "id": "iqoo-16r-20261226",
    "company": "iQOO",
@@ -14,6 +38,18 @@
    "source": "https://www.gizmochina.com/2026/12/26/iqoo-16r-china-telecom-listing-confirms-design-dimensity-9500m-chip-and-9100mah-battery/",
    "note": "ظهر في قاعدة China Telecom — الإعلان الرسمي لسه ما جاءش",
    "price": "$168"
+  },
+  {
+   "id": "vivo-y600-pro-max-20261225",
+   "company": "vivo",
+   "company_ar": "فيفو",
+   "name": "vivo Y600 Pro Max",
+   "category": "phone",
+   "announced": "2026-12-25",
+   "market": "الصين",
+   "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-y600-pro-max-teasers/-952x498w6/gsmarena_00.jpg",
+   "source": "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
+   "note": "تيزر رسمي — المواصفات والسعر لسه مش معلنين"
   },
   {
    "id": "nothing-phone-4c-20261224",
